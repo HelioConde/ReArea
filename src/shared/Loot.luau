@@ -24,6 +24,15 @@ export type Bag = {
 -- `set` junta as peças de um conjunto; acessório solto fica sem.
 export type Piece = { id: string, slot: string, set: string? }
 
+-- TODO (futuro, após o beta; pedido do proprietário em 27/12/2026): expandir
+-- as raridades de armaduras e itens em dois tiers acima de Lendário.
+-- Paleta proposta para validação: Comum cinza, Incomum verde, Raro azul,
+-- Épico roxo, Lendário laranja, Mítico vermelho e Divino branco iridescente.
+-- Confirmar a troca roxo/laranja e os nomes finais antes da implementação.
+-- Conciliar a Incomum do site/GDD com as quatro raridades deste módulo.
+-- Revisar forja, drops, atributos, garantias, coleção, inventário/UI,
+-- salvamento/migração e testes; não alterar dados ou balanceamento do beta agora.
+
 local Loot = {
 	CAP = 60, -- lugares na mochila
 	EPIC_EVERY = 8, -- no pior azar, um épico ou melhor a cada tantos baús
