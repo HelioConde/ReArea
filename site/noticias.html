@@ -31,102 +31,101 @@
   </div>
   <a class="site-jogar" href="https://www.roblox.com/discover/?Keyword=RE%3AARIA">Encontrar no Roblox <span aria-hidden="true">↗</span></a>
 </nav>
-<main id="conteudo">
-  <header class="editorial-hero">
-    <img src="img/abertura.webp" width="1920" height="1200" alt="" fetchpriority="high">
-    <div class="editorial-hero-texto">
-      <p class="editorial-kicker">RE:ARIA · BETA</p>
-      <h1>Diário de desenvolvimento</h1>
-      <p>Um mundo em evolução. Acompanhe o que chegou ao jogo, o que estamos construindo e o que vem depois.</p>
-      <div class="editorial-ancoras" aria-label="Nesta página">
-        <a href="#noticias">Notícias</a><a href="#atualizacoes">Atualizações</a><a href="#roadmap">Planejamentos futuros</a>
-      </div>
+<main id="conteudo" class="diario-compacto">
+  <header class="diario-topo">
+    <div>
+      <p class="editorial-meta"><span class="estado estado-beta">Beta</span><time datetime="2026-12-29">Atualizado em 29 dez. 2026</time></p>
+      <h1>Notícias e atualizações</h1>
+      <p>Acompanhe o que chegou e o que vem por aí.</p>
     </div>
+    <nav class="diario-atalhos" aria-label="Nesta página">
+      <a href="#noticias">Notícias <span aria-hidden="true">↓</span></a>
+      <a href="#atualizacoes">Atualizações <span aria-hidden="true">↓</span></a>
+      <a href="#roadmap">Futuro do jogo <span aria-hidden="true">↓</span></a>
+    </nav>
   </header>
 
-  <section id="noticias" class="editorial-secao" aria-labelledby="t-noticias">
-    <div class="editorial-heading"><div><p class="editorial-kicker">Diário do jogo</p><h2 id="t-noticias">Últimas notícias</h2></div><time datetime="2026-12-29">29 de dezembro de 2026</time></div>
-    <article class="editorial-feature" id="praca">
-      <div class="editorial-feature-img"><img src="img/fase-vale-dos-espiritos.webp" width="1280" height="720" alt="Paisagem mágica de Re:Aria, com lanternas e espíritos." loading="lazy"><span>Arte do mundo de Re:Aria</span></div>
-      <div class="editorial-feature-body">
-        <div class="editorial-meta"><span class="estado estado-dev">Em desenvolvimento</span><time datetime="2026-12-29">29 dez. 2026</time></div>
-        <h3>Praça da Ressonância: um lugar para encontrar sua equipe</h3>
-        <p>Estamos trabalhando em um lobby compartilhado para que os jogadores possam encontrar amigos, conhecer novas pessoas e conversar antes de partir para uma missão.</p>
-        <ul class="editorial-lista">
-          <li>Personagens e mascotes de outros jogadores visíveis na praça.</li>
-          <li>Chat de texto com balões de fala sobre os personagens.</li>
-          <li>Praça que se expande conforme a população e aproxima amigos no nascimento.</li>
-          <li>Busca de grupos sem precisar ficar preso em uma sala de espera.</li>
-        </ul>
-        <p class="editorial-nota">A atualização está em construção e ainda não tem data de lançamento confirmada.</p>
-      </div>
-    </article>
-
-    <div class="editorial-cards">
-      <article class="editorial-card">
-        <img src="img/fase-bosque-dos-slimes.webp" width="1280" height="720" alt="Bosque dos Slimes, com um chefe de geleca azul." loading="lazy">
-        <div><div class="editorial-meta"><span class="estado estado-beta">Beta</span><time datetime="2026-12-29">29 dez. 2026</time></div>
-          <h3>Re:Aria está em fase beta</h3>
-          <p>O primeiro mundo está aberto para explorar: dez fases, cinco dificuldades, combate lateral e evolução de equipamentos, talentos e mascotes. Os testes com a comunidade ajudam a orientar as próximas melhorias.</p>
+  <div class="diario-colunas">
+    <section id="noticias" class="diario-painel" aria-labelledby="t-noticias">
+      <h2 id="t-noticias">Últimas notícias</h2>
+      <article class="noticia-curta noticia-principal" id="praca">
+        <img src="img/fase-vale-dos-espiritos.webp" width="1280" height="720" alt="Cenário do Vale dos Espíritos." loading="lazy">
+        <div class="noticia-conteudo">
+          <div class="editorial-meta"><span class="estado estado-dev">Em desenvolvimento</span><time datetime="2026-12-29">29 dez.</time></div>
+          <h3>Praça da Ressonância</h3>
+          <p>Chat em balões, amigos próximos e praça que cresce com a população.</p>
+          <details>
+            <summary>Ver novidades</summary>
+            <ul>
+              <li>Jogadores e mascotes visíveis no mesmo cenário.</li>
+              <li>Chat de texto com balões sobre os personagens.</li>
+              <li>Praça dinâmica e amigos nascendo próximos.</li>
+              <li>Recrutamento sem interromper a exploração.</li>
+            </ul>
+            <p class="diario-nota">Ainda sem data de lançamento.</p>
+          </details>
+        </div>
+      </article>
+      <article class="noticia-curta">
+        <img src="img/fase-bosque-dos-slimes.webp" width="1280" height="720" alt="Bosque dos Slimes." loading="lazy">
+        <div class="noticia-conteudo">
+          <div class="editorial-meta"><span class="estado estado-beta">Disponível na beta</span><time datetime="2026-12-29">29 dez.</time></div>
+          <h3>Re:Aria está em beta</h3>
+          <p>10 fases, 5 dificuldades, equipamentos e mascotes.</p>
           <a class="editorial-link" href="index.html">Conhecer o jogo →</a>
         </div>
       </article>
-      <article class="editorial-card">
-        <img src="img/golpe-habilidade.webp" width="960" height="600" alt="Lia usando seus poderes musicais em combate." loading="lazy">
-        <div><div class="editorial-meta"><span class="estado estado-dev">Em desenvolvimento</span><time datetime="2026-12-29">29 dez. 2026</time></div>
-          <h3>Mais motivos para jogar em grupo</h3>
-          <p>Estamos melhorando a formação de equipes: convites na praça, busca de grupos compatíveis e a liberdade de conversar ou organizar seus equipamentos enquanto espera outros jogadores.</p>
-          <a class="editorial-link" href="#roadmap">Ver o que vem depois →</a>
+      <article class="noticia-curta">
+        <img src="img/golpe-habilidade.webp" width="960" height="600" alt="Lia em combate." loading="lazy">
+        <div class="noticia-conteudo">
+          <div class="editorial-meta"><span class="estado estado-dev">Em desenvolvimento</span><time datetime="2026-12-29">29 dez.</time></div>
+          <h3>Grupos mais fáceis de encontrar</h3>
+          <p>Convites, busca de equipes e espera em segundo plano.</p>
+          <a class="editorial-link" href="#roadmap">Ver planejamento →</a>
         </div>
       </article>
-    </div>
-  </section>
+    </section>
 
-  <section id="atualizacoes" class="editorial-secao editorial-atualizacoes" aria-labelledby="t-atualizacoes">
-    <div class="editorial-heading"><div><p class="editorial-kicker">Histórico do jogo</p><h2 id="t-atualizacoes">Atualizações</h2></div></div>
-    <article class="registro">
-      <div class="registro-data"><time datetime="2026-12-29">29 dez.<br> 2026</time><span class="estado estado-beta">Beta atual</span></div>
-      <div class="registro-corpo">
-        <h3>Visão geral da beta</h3>
-        <p>Registro inicial das funcionalidades apresentadas na beta, não uma nova atualização publicada nesta data.</p>
-        <dl class="registro-lista">
-          <div><dt>Mundo inicial</dt><dd>Dez fases na Floresta Sussurrante e cinco níveis de dificuldade.</dd></div>
-          <div><dt>Combate e progressão</dt><dd>Combos, habilidades, esquivas, árvores de talentos e equipamentos de diferentes raridades.</dd></div>
-          <div><dt>Mascotes e forja</dt><dd>Companheiros de aventura e evolução de itens por materiais.</dd></div>
-          <div><dt>Cooperativo</dt><dd>Formação de equipes de até três jogadores, com grupos públicos ou por código.</dd></div>
+    <section id="atualizacoes" class="diario-painel" aria-labelledby="t-atualizacoes">
+      <h2 id="t-atualizacoes">Atualizações</h2>
+      <article class="beta-resumo">
+        <div class="editorial-meta"><span class="estado estado-beta">Beta atual</span><time datetime="2026-12-29">29 dez. 2026</time></div>
+        <h3>O que já existe no jogo</h3>
+        <dl class="beta-fatos">
+          <div><dt>Mundo inicial</dt><dd>10 fases e 5 dificuldades.</dd></div>
+          <div><dt>Combate e evolução</dt><dd>Combos, habilidades, esquivas e talentos.</dd></div>
+          <div><dt>Equipamentos e mascotes</dt><dd>Raridades, materiais e forja.</dd></div>
+          <div><dt>Cooperativo</dt><dd>Grupos de até 3, públicos ou por código.</dd></div>
         </dl>
-        <p class="editorial-nota">Durante a beta, conteúdo, equilíbrio e desempenho podem mudar.</p>
-      </div>
-    </article>
-  </section>
+        <p class="diario-nota">Resumo da beta, não uma atualização lançada nesta data.</p>
+      </article>
+    </section>
+  </div>
 
-  <section id="roadmap" class="editorial-secao" aria-labelledby="t-roadmap">
-    <div class="editorial-heading"><div><p class="editorial-kicker">Próximos passos</p><h2 id="t-roadmap">Planejamentos futuros</h2></div></div>
-    <p class="editorial-intro">Tudo o que está abaixo ainda precisa de desenvolvimento ou validação. A ordem e o conteúdo podem mudar conforme os testes e o retorno da comunidade.</p>
+  <section id="roadmap" class="diario-roadmap" aria-labelledby="t-roadmap">
+    <div class="diario-titulo"><h2 id="t-roadmap">Planejamentos futuros</h2><p>Prioridades sujeitas a testes e mudanças.</p></div>
     <div class="roadmap-grid">
       <div class="roadmap-col">
         <h3><span class="roadmap-dot dot-dev"></span>Em desenvolvimento</h3>
-        <article><h4>Praça da Ressonância</h4><p>Um lobby vivo, com chat de texto em balões, presença real de jogadores, mascotes e encontro de amigos.</p></article>
-        <article><h4>Central de grupos</h4><p>Encontrar pessoas de diferentes fases e dificuldades, criar equipes e receber convites enquanto explora a praça.</p></article>
-        <article><h4>Equipes persistentes</h4><p>Confirmação de prontidão e retorno ao lobby juntos, sem perder a equipe após cada missão.</p></article>
+        <article><h4>Praça da Ressonância</h4><p>Lobby vivo, chat em balões e encontro de amigos.</p></article>
+        <article><h4>Central de grupos</h4><p>Busca de equipes e convites na praça.</p></article>
+        <article><h4>Equipes persistentes</h4><p>Prontidão e retorno juntos após a missão.</p></article>
       </div>
       <div class="roadmap-col">
         <h3><span class="roadmap-dot dot-next"></span>Próximas prioridades</h3>
-        <article><h4>Estabilidade e desempenho</h4><p>Testes em PC e celular, sincronização e expansão da praça para diferentes quantidades de jogadores.</p></article>
-        <article><h4>Equilíbrio e progressão</h4><p>Ajustes de habilidades, desafios, recompensas e experiência de jogo baseados nos testes.</p></article>
-        <article><h4>Melhorias de interface</h4><p>Facilitar o acesso aos grupos, equipamentos e recursos sociais em diferentes dispositivos.</p></article>
+        <article><h4>Estabilidade e desempenho</h4><p>Testes no PC e celular, sincronização e expansão da praça.</p></article>
+        <article><h4>Equilíbrio e progressão</h4><p>Habilidades, desafios e recompensas.</p></article>
+        <article><h4>Melhorias de interface</h4><p>Menus e recursos sociais mais acessíveis.</p></article>
       </div>
       <div class="roadmap-col">
         <h3><span class="roadmap-dot dot-future"></span>Visão futura</h3>
-        <article><h4>Mais aventuras</h4><p>Expandir o universo com novas fases, histórias e desafios.</p></article>
-        <article><h4>Novos personagens e visuais</h4><p>Ampliar as possibilidades de combate e personalização, preservando a identidade de cada herói.</p></article>
-        <article><h4>Cooperativo ampliado</h4><p>Avaliar equipes maiores e novas formas de jogar juntos, após validar a estrutura atual.</p></article>
+        <article><h4>Mais aventuras</h4><p>Novas fases, histórias e desafios.</p></article>
+        <article><h4>Novos personagens e visuais</h4><p>Mais formas de jogar e personalizar.</p></article>
+        <article><h4>Cooperativo ampliado</h4><p>Avaliar equipes maiores após validar as atuais.</p></article>
       </div>
     </div>
-    <p class="editorial-nota">Sem prazos anunciados. Novas funcionalidades só serão consideradas disponíveis quando publicadas e verificadas.</p>
+    <p class="diario-nota">Sem datas anunciadas. Os planos não são funcionalidades já publicadas.</p>
   </section>
-
-  <section class="editorial-final" aria-labelledby="t-aventura"><div><h2 id="t-aventura">Sua próxima aventura espera.</h2><p>Conheça Re:Aria no Roblox e acompanhe o desenvolvimento da beta.</p></div><a class="site-jogar" href="https://www.roblox.com/discover/?Keyword=RE%3AARIA">Encontrar no Roblox ↗</a></section>
 </main>
 <footer>
   <p class="fim">Re:Aria · RPG de ação 2D</p>
