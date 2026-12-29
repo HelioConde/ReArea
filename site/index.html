@@ -6,14 +6,14 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; media-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <title>Re:Aria, RPG de ação 2D no Roblox</title>
-<meta name="description" content="Lia é uma arqueira elfa que luta com música. RPG de ação 2D de lado, sozinho ou em grupo de até 3. Em desenvolvimento, em breve no Roblox.">
+<meta name="description" content="Lia é uma arqueira elfa que luta com música. RPG de ação 2D de lado, sozinho ou em grupo de até 3. Em fase beta no Roblox.">
 <meta name="theme-color" content="#161d38">
 <link rel="canonical" href="https://helioconde.github.io/ReArea/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
 <meta property="og:url" content="https://helioconde.github.io/ReArea/">
 <meta property="og:title" content="Re:Aria">
-<meta property="og:description" content="Uma arqueira elfa que luta com música. RPG de ação 2D, em breve no Roblox.">
+<meta property="og:description" content="Uma arqueira elfa que luta com música. RPG de ação 2D em fase beta no Roblox.">
 <meta property="og:image" content="https://helioconde.github.io/ReArea/img/compartilhar.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -26,6 +26,16 @@
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
+<nav class="site-nav" aria-label="Navegação principal">
+  <a class="site-marca" href="index.html" aria-label="Re:Aria — início"><img src="img/icone.png" alt="" width="40" height="40"><span>Re:Aria</span></a>
+  <div class="site-links">
+    <a href="index.html" aria-current="page">Início</a>
+    <a href="noticias.html">Notícias</a>
+    <a href="noticias.html#atualizacoes">Atualizações</a>
+    <a href="noticias.html#roadmap">Futuro do jogo</a>
+  </div>
+  <a class="site-jogar" href="https://www.roblox.com/discover/?Keyword=RE%3AARIA">Encontrar no Roblox <span aria-hidden="true">↗</span></a>
+</nav>
 <header class="abertura">
   <picture class="cena">
     <source media="(max-width: 760px)" srcset="img/abertura-celular.webp" width="720" height="1200">
@@ -35,7 +45,8 @@
     <h1><img src="img/nome.svg" width="640" height="190" alt="Re:Aria"></h1>
     <div class="placa"><div>
       <p class="frase">RPG de ação 2D de lado no Roblox, para jogar sozinho ou em grupo de até 3.</p>
-      <p class="situacao">Em desenvolvimento, em breve no Roblox.</p>
+      <p class="situacao">Em fase beta no Roblox.</p>
+      <a class="site-jogar hero-jogar" href="https://www.roblox.com/discover/?Keyword=RE%3AARIA">Encontrar no Roblox ↗</a>
     </div></div>
   </div>
 </header>
@@ -47,6 +58,14 @@
 </button>
 
 <main id="conteudo">
+
+<section class="noticias-destaque" aria-labelledby="t-novidades">
+  <div class="destaque-texto"><div class="editorial-meta"><span class="estado estado-dev">Em desenvolvimento</span><time datetime="2026-12-29">29 dez. 2026</time></div>
+    <h2 id="t-novidades">A próxima aventura começa na praça.</h2>
+    <p>A Praça da Ressonância está ganhando uma nova vida: encontros com amigos, conversas em balões e uma maneira mais fácil de formar equipes sem parar de explorar.</p>
+    <a class="editorial-link" href="noticias.html">Acompanhar as novidades <span aria-hidden="true">→</span></a>
+  </div><a class="destaque-imagem" href="noticias.html" aria-label="Ler o diário de desenvolvimento"><img src="img/fase-vale-dos-espiritos.webp" width="1280" height="720" loading="lazy" alt="Cenário do Vale dos Espíritos de Re:Aria, com lanternas e névoa."></a>
+</section>
 
 <section class="historia" aria-labelledby="t-historia">
   <img src="img/lia.webp" width="520" height="820" loading="lazy" alt="Lia de corpo inteiro: cabelo azul-petróleo, orelhas de elfa, túnica branca e azul e o arco em forma de harpa.">
@@ -237,7 +256,8 @@
 </main>
 
 <footer>
-  <p class="fim">Re:Aria está em desenvolvimento. Em breve no Roblox.</p>
+  <p class="fim">Re:Aria está em fase beta no Roblox.</p>
+  <p class="editorial-footer"><a href="noticias.html">Notícias</a> · <a href="noticias.html#atualizacoes">Atualizações</a> · <a href="noticias.html#roadmap">Planejamentos futuros</a></p>
   <p>As imagens são do jogo em desenvolvimento e podem mudar. Projeto independente, sem ligação com a Roblox Corporation.</p>
 </footer>
 </body>
