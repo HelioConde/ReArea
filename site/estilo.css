@@ -296,3 +296,30 @@ footer .fim { color: var(--luz); font-size: 1.25rem; font-weight: 700; margin-bo
 .diario-compacto .roadmap-col p { font-size:.95rem; color:#dbe4f0; line-height:1.4; }
 @media(max-width:900px) { .diario-topo { align-items:flex-start; flex-direction:column; gap:15px; }.diario-colunas { grid-template-columns:1fr; gap:24px; }.diario-compacto .roadmap-grid { grid-template-columns:1fr; }.diario-compacto { padding-top:20px; }.diario-topo { padding-top:8px; } }
 @media(max-width:500px) { .diario-topo h1 { font-size:2rem; }.diario-atalhos { gap:6px; }.diario-atalhos a { font-size:.8rem; padding:7px 9px; }.noticia-curta { grid-template-columns:76px minmax(0,1fr); padding:11px; gap:10px; }.noticia-curta > img { height:70px; }.noticia-conteudo h3 { font-size:1.08rem; }.noticia-conteudo p { font-size:.95rem; }.diario-compacto .estado { font-size:.73rem; }.beta-resumo { padding:14px; } }
+
+
+/* Crônicas e feedback: conteúdo compacto, legível e responsivo. */
+.site-links { gap:clamp(10px,1.5vw,22px); }
+.site-links a { white-space:nowrap; }
+@media(max-width:1130px) { .site-nav { flex-wrap:wrap; gap:12px; }.site-links { order:3; flex-basis:100%; justify-content:flex-start; flex-wrap:wrap; } }
+.cronicas section + section { margin-top:26px; }
+.cronica-card { background:#1b2940; border:1px solid #3b506b; border-radius:8px; padding:20px; min-width:0; }
+.cronica-card h3 { font:800 1.35rem/1.25 "Segoe UI",system-ui,sans-serif; margin-bottom:8px; }
+.cronica-card p { color:#e0e9f5; font-size:1.05rem; line-height:1.55; }
+.cronica-card p + p { margin-top:9px; }
+.cronica-mundo { display:grid; grid-template-columns:minmax(0,300px) minmax(0,1fr); gap:24px; align-items:center; }
+.cronica-mundo img { border-radius:6px; width:100%; aspect-ratio:16/9; object-fit:cover; }
+.cronicas-personagens { display:grid; grid-template-columns:minmax(0,1.3fr) minmax(0,1fr); gap:16px; }
+.cronica-lia { display:grid; grid-template-columns:minmax(0,128px) minmax(0,1fr); gap:18px; align-items:center; }
+.cronica-lia img { width:100%; max-height:220px; object-fit:contain; }
+.cronica-card .cronica-poder { color:#79dcec; font-weight:750; font-size:.95rem; margin-bottom:10px; }
+.cronica-mira { border-color:#62598e; background:#24263e; }
+.cronica-mira .cronica-poder { color:#d9c0ff; }
+.cronica-rodape { border-top:1px solid #34485f; margin-top:24px; padding-top:16px; display:flex; flex-wrap:wrap; align-items:center; gap:8px 24px; justify-content:space-between; }
+.cronica-rodape p { color:#dbe4f0; font-size:.98rem; }
+.feedback-grid { display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,1fr); gap:16px; }
+.feedback-grid section { padding:22px; }
+.feedback-principal .feedback-cta { margin:18px 0 12px; }
+.feedback-principal .feedback-info { color:#c3d0e0; font-size:.9rem; line-height:1.5; }
+@media(max-width:860px) { .cronicas-personagens,.feedback-grid { grid-template-columns:1fr; }.cronica-mundo { grid-template-columns:minmax(110px,30%) minmax(0,1fr); gap:18px; } }
+@media(max-width:520px) { .cronica-card,.feedback-grid section { padding:15px; }.cronica-mundo { grid-template-columns:1fr; }.cronica-mundo img { max-height:145px; }.cronica-lia { grid-template-columns:80px minmax(0,1fr); gap:12px; align-items:start; }.cronica-card p { font-size:1rem; }.feedback-cta { width:100%; }.site-links { gap:8px 14px; } }
