@@ -280,6 +280,7 @@ footer .fim { color: var(--luz); font-size: 1.25rem; font-weight: 700; margin-bo
 .noticia-conteudo details li + li { margin-top:3px; }
 .beta-resumo { background:#1b2940; border:1px solid #3b506b; border-radius:7px; padding:18px; }
 .beta-resumo h3 { margin:9px 0 12px; }
+.beta-resumo + .beta-resumo { margin-top:12px; }
 .beta-fatos > div { padding:10px 0; border-top:1px solid #3c506b; }
 .beta-fatos dt { color:#f1f6fa; font-size:1rem; font-weight:800; line-height:1.4; }
 .beta-fatos dd { color:#dbe4f0; font-size:.97rem; line-height:1.4; margin-top:3px; }
